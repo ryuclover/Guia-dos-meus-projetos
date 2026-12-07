@@ -9,17 +9,15 @@
 
 Um mapa do meu portfólio, com o objetivo de cada projeto, tecnologias, decisões de engenharia e caminhos para testar ou explorar o código.
 
-**Última revisão: 30 de outubro de 2026.** · [Repositório deste guia](https://github.com/ryuclover/Guia-dos-meus-projetos)
+**Última revisão: 7 de dezembro de 2026.** · [Repositório deste guia](https://github.com/ryuclover/Guia-dos-meus-projetos)
 
 </div>
 
 ## 📑 Navegação
 
 - [Visão geral](#visao-geral)
-- [Extensões e ferramentas criativas](#ferramentas-criativas): Wide Studio e Photopea AI Studio
-- [Aplicações web e plataformas](#aplicacoes-web): Olympus Painel, BeeHost, Fast-Travel, Clicktube, Pixelboard, Serapeu e mangator
-- [Desktop, dados e infraestrutura](#sistemas): Masquerada, Projeto Korp, Módulo Mercado Pago e Cornucopia
-- [Interfaces e portfólio](#interfaces): portfólio pessoal e HÔTE
+- [Projetos em destaque](#destaques): FastBus, Wide Studio, Photopea AI Studio, BeeHost e Masquerada
+- [Outros projetos](#outros): em ordem de complexidade, do mais completo ao mais simples
 - [Matriz de tecnologias](#tecnologias)
 - [Sobre o autor](#autor)
 
@@ -27,29 +25,35 @@ Um mapa do meu portfólio, com o objetivo de cada projeto, tecnologias, decisõe
 
 ## 📊 Visão geral
 
+Os cinco primeiros são os que melhor representam o meu trabalho. Os demais ficam abaixo, [em outra seção](#outros).
+
 | Projeto | Categoria | Tecnologias principais | Acesso |
 | :--- | :--- | :--- | :--- |
+| [FastBus](#fastbus) | Mobilidade / comparação de passagens | Next.js, TypeScript, extensão de navegador, web scraping | [Demo](https://fastbus-five.vercel.app) |
 | [Wide Studio](#wide-studio) | Extensão / edição de vídeo | TypeScript, extensão de navegador, wide.video | [Download](https://github.com/ryuclover/wide-studio/releases/latest) |
 | [Photopea AI Studio](#photopea-ai-studio) | Plugin / edição de imagem com IA | React, TypeScript, Vite, SDXL | [Repositório](https://github.com/ryuclover/photopea-ai-studio) |
-| [Olympus Painel](#olympus-painel) | Prospecção / CRM / desktop | React, TypeScript, Electron, Python, Flask, SQLite, Supabase | [Repositório](https://github.com/ryuclover/Olympus-painel) |
 | [BeeHost](#beehost) | Hospedagem de jogos / cloud | React, TypeScript, Node.js, Asaas, Daytona | [Repositório](https://github.com/ryuclover/BeeHost) |
-| [Fast-Travel](#fast-travel) | Mobilidade / comparação de passagens | Next.js, TypeScript, APIs, web scraping | [Demo](https://fast-travel-phi.vercel.app) |
-| [Clicktube](#clicktube) | Compartilhamento de vídeos | React, Express, MongoDB, Cloudinary | [Demo](https://clicktubeapp.vercel.app) |
-| [Pixelboard](#pixelboard) | Jogos multiplayer | React, Express, Socket.io, Prisma, PostgreSQL | [Demo](https://pixel-board-platform.vercel.app) |
-| [Serapeu](#serapeu) | Compartilhamento de conhecimento | Next.js, Supabase, PostgreSQL, Vitest | [Demo](https://serapeu.vercel.app) |
-| [mangator](#mangator) | Catálogo / leitura de quadrinhos | React, TypeScript, Vite | [Demo](https://mangator.vercel.app) |
 | [Masquerada](#masquerada) | Comunicação desktop P2P | Electron, React, TypeScript, WebRTC, SQLite | [Download](https://github.com/ryuclover/Masquerada/releases/latest) |
-| [Projeto Korp](#projeto-korp) | DevOps / observabilidade | Go, Docker, NGINX, Prometheus, Grafana, Ansible | [Repositório](https://github.com/ryuclover/http-server-projeto-korp) |
-| [Módulo Mercado Pago](#mercado-pago) | Integração de pagamentos PIX | Python, Flask, SQLAlchemy | [Repositório](https://github.com/ryuclover/Modulo-mercado-pago) |
-| [Cornucopia](#cornucopia) | Análise quantitativa / dados | Python, SQLite, pytest | [Repositório](https://github.com/ryuclover/cornucopia) |
-| [Portfólio pessoal](#portfolio-pessoal) | Apresentação profissional | HTML, CSS, JavaScript | [Site](https://site-six-gules-60.vercel.app) |
-| [HÔTE](#hote) | Interface de eventos | HTML, CSS, JavaScript | [Demo](https://hote-main.vercel.app) |
 
 Os links de demonstração são os publicados pelos projetos; a disponibilidade pode variar. Para instalação e requisitos completos, consulte o README de cada repositório.
 
-<a id="ferramentas-criativas"></a>
+<a id="destaques"></a>
 
-## 🎬 Extensões e ferramentas criativas
+## ⭐ Projetos em destaque
+
+<a id="fastbus"></a>
+
+### FastBus
+
+Comparador de passagens de ônibus que consulta várias empresas de uma vez, sem exigir conta, e avisa quando aparece a passagem ou o preço que você quer, inclusive vagas do **ID Jovem**.
+
+- **Stack:** Next.js, TypeScript, SQLite/Turso, Vercel, extensão de navegador (Manifest V3), WhatsApp e e-mail para alertas.
+- **Fontes:** Buser, Embarca, Águia Branca, Guanabara, Mobifácil, Pássaro Marron, Andorinha, Reunidas, ClickBus e Gontijo (as duas últimas, quando não dá para consultar, só orientam).
+- **Extensão:** busca pela conexão de quem usa, entra no site sem senha, procura os alertas sozinha no intervalo escolhido e avisa pelo navegador.
+- **Engenharia:** validação das ofertas (descarta vaga sem preço confirmado), cache e limites por IP, pausa automática quando uma fonte bloqueia, nenhuma tentativa de burlar CAPTCHA, e mais de 200 testes automatizados.
+- **Limites:** preços e vagas vêm das próprias fontes e mudam; o ID Jovem só é confirmado quando a fonte informa a cota.
+
+**[Demo](https://fastbus-five.vercel.app) · [Código e execução local](https://github.com/ryuclover/fastbus#readme)**
 
 <a id="wide-studio"></a>
 
@@ -83,9 +87,51 @@ Plugin experimental para alterar áreas selecionadas de uma imagem com IA e inse
 
 **Como executar:** com Node.js 22.18+ e npm, rode `npm ci` e `npm run dev`. Abra a URL do Vite, clique em **Abrir no Photopea** e acesse o painel **AI Studio**. Verificações: `npm test`, `npm run lint` e `npm run build`.
 
-<a id="aplicacoes-web"></a>
+<a id="beehost"></a>
 
-## 🌐 Aplicações web e plataformas
+### BeeHost
+
+Plataforma de venda, provisionamento e gerenciamento de servidores **Minecraft PaperMC**, conectando uma vitrine pixel art ao fluxo de pagamento e à infraestrutura em nuvem.
+
+- **Stack:** React, TypeScript, Tailwind CSS, Vite, Node.js, Asaas, Daytona Cloud, PaperMC e Crafty Controller.
+- **Recursos:** catálogo de planos, checkout PIX com QR Code, confirmação por webhook, área do cliente com ações de energia e painel administrativo.
+- **Engenharia:** separação entre vitrine, API de pagamentos e orquestração; scripts de provisionamento, tunelamento e migração; interface em português e inglês e efeitos com Web Audio API.
+- **Demonstração:** o projeto documenta um modo de simulação de pagamento para explorar o fluxo local. Pagamentos e provisionamento reais dependem das credenciais e serviços configurados.
+
+**[Código, capturas e guia completo](https://github.com/ryuclover/BeeHost#readme)**
+
+**Como executar:** instale com `npm install`, copie `.env.example` para `.env` e siga a configuração do README. Em terminais separados, rode `npm run backend` e `npm run dev`. Verificações: `npm test` e `npm run build`.
+
+<a id="masquerada"></a>
+
+### Masquerada
+
+Aplicação desktop de comunicação **P2P e local-first**, com organização em servidores e canais.
+
+- **Stack:** Electron, React, TypeScript, Vite, WebRTC e SQLite.
+- **Recursos:** mensagens, chamadas de voz, compartilhamento de tela e histórico local.
+- **Engenharia:** integração do runtime desktop com a interface React, persistência na máquina do usuário e conexões entre pares via WebRTC.
+
+**[Download para Windows](https://github.com/ryuclover/Masquerada/releases/latest) · [Código, arquitetura e execução](https://github.com/ryuclover/Masquerada#readme)**
+
+<a id="outros"></a>
+
+## 🗂️ Outros projetos
+
+Ordenados por complexidade, do mais completo ao mais simples: vale começar pelos primeiros. Vários são estudos ou projetos antigos e não recebem manutenção.
+
+| Projeto | Categoria | Tecnologias principais | Acesso |
+| :--- | :--- | :--- | :--- |
+| [Olympus Painel](#olympus-painel) | Prospecção / CRM / desktop | React, TypeScript, Electron, Python, Flask, SQLite, Supabase | [Repositório](https://github.com/ryuclover/Olympus-painel) |
+| [Serapeu](#serapeu) | Compartilhamento de conhecimento | Next.js, Supabase, PostgreSQL, Vitest | [Demo](https://serapeu.vercel.app) |
+| [Pixelboard](#pixelboard) | Jogos multiplayer | React, Express, Socket.io, Prisma, PostgreSQL | [Demo](https://pixel-board-platform.vercel.app) |
+| [Cornucopia](#cornucopia) | Análise quantitativa / dados | Python, SQLite, pytest | [Repositório](https://github.com/ryuclover/cornucopia) |
+| [Projeto Korp](#projeto-korp) | DevOps / observabilidade | Go, Docker, NGINX, Prometheus, Grafana, Ansible | [Repositório](https://github.com/ryuclover/http-server-projeto-korp) |
+| [Clicktube](#clicktube) | Compartilhamento de vídeos | React, Express, MongoDB, Cloudinary | [Demo](https://clicktubeapp.vercel.app) |
+| [Módulo Mercado Pago](#mercado-pago) | Integração de pagamentos PIX | Python, Flask, SQLAlchemy | [Repositório](https://github.com/ryuclover/Modulo-mercado-pago) |
+| [mangator](#mangator) | Catálogo / leitura de quadrinhos | React, TypeScript, Vite | [Demo](https://mangator.vercel.app) |
+| [HÔTE](#hote) | Interface de eventos | HTML, CSS, JavaScript | [Demo](https://hote-main.vercel.app) |
+| [Portfólio pessoal](#portfolio-pessoal) | Apresentação profissional | HTML, CSS, JavaScript | [Site](https://site-six-gules-60.vercel.app) |
 
 <a id="olympus-painel"></a>
 
@@ -102,44 +148,17 @@ Plataforma de prospecção comercial e gestão de leads, com aplicativo desktop,
 
 **Como executar:** instale as dependências com `npm ci` e `python -m pip install -r backend/requirements.txt`, configure as variáveis conforme os arquivos de exemplo e inicie `npm run dev`. Em outro terminal, rode `python app.py` na pasta `backend`. O acesso e as integrações exigem configuração própria; os dados de usuários e credenciais não acompanham o código público.
 
-<a id="beehost"></a>
+<a id="serapeu"></a>
 
-### BeeHost
+### Serapeu
 
-Plataforma de venda, provisionamento e gerenciamento de servidores **Minecraft PaperMC**, conectando uma vitrine pixel art ao fluxo de pagamento e à infraestrutura em nuvem.
+Plataforma colaborativa para criar, organizar e compartilhar tutoriais passo a passo.
 
-- **Stack:** React, TypeScript, Tailwind CSS, Vite, Node.js, Asaas, Daytona Cloud, PaperMC e Crafty Controller.
-- **Recursos:** catálogo de planos, checkout PIX com QR Code, confirmação por webhook, área do cliente com ações de energia e painel administrativo.
-- **Engenharia:** separação entre vitrine, API de pagamentos e orquestração; scripts de provisionamento, tunelamento e migração; interface em português e inglês e efeitos com Web Audio API.
-- **Demonstração:** o projeto documenta um modo de simulação de pagamento para explorar o fluxo local. Pagamentos e provisionamento reais dependem das credenciais e serviços configurados.
+- **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL/PLpgSQL e Vitest.
+- **Recursos:** tutoriais com blocos de código, autenticação, perguntas e solicitações da comunidade, votação e administração.
+- **Engenharia:** Row Level Security, controle de papéis no banco, funções e triggers, proteção de fluxos de autenticação e testes automatizados.
 
-**[Código, capturas e guia completo](https://github.com/ryuclover/BeeHost#readme)**
-
-**Como executar:** instale com `npm install`, copie `.env.example` para `.env` e siga a configuração do README. Em terminais separados, rode `npm run backend` e `npm run dev`. Verificações: `npm test` e `npm run build`.
-
-<a id="fast-travel"></a>
-
-### Fast-Travel
-
-Comparador de passagens de ônibus que reúne buscas por origem, destino e intervalo de datas, com consulta de disponibilidade de benefícios **ID Jovem** e links para os provedores.
-
-- **Stack:** Next.js, TypeScript, Tailwind CSS, APIs e web scraping.
-- **Engenharia:** integração de múltiplos provedores, normalização de itinerários, comparação de tarifas e filtros por viação, horário e classe.
-- **Objetivo:** reduzir a busca manual em diferentes sites e datas. A disponibilidade e a confirmação do benefício dependem dos dados retornados pelos provedores.
-
-**[Demo](https://fast-travel-phi.vercel.app) · [Código e execução local](https://github.com/ryuclover/Fast-Travel#readme)**
-
-<a id="clicktube"></a>
-
-### Clicktube
-
-Plataforma de compartilhamento e reprodução de vídeos inspirada no YouTube.
-
-- **Stack:** React, Vite, Node.js, Express, MongoDB/Mongoose e Cloudinary.
-- **Recursos:** player com atalhos de teclado, Picture-in-Picture, pré-carregamento e barra de buffer; feed com rolagem infinita, busca e navegação para visitantes.
-- **Engenharia:** API separada por controllers, autenticação JWT em cookies HTTP-only, validação de consultas e upload de mídia para Cloudinary.
-
-**[Demo indicada no README](https://clicktubeapp.vercel.app) · [Código e execução local](https://github.com/ryuclover/Clicktube#readme)**
+**[Demo](https://serapeu.vercel.app) · [Código, arquitetura e execução](https://github.com/ryuclover/Serapeu#readme)**
 
 <a id="pixelboard"></a>
 
@@ -153,45 +172,17 @@ Arcade de **xadrez e damas**, com partidas locais, contra o computador e multipl
 
 **[Demo](https://pixel-board-platform.vercel.app) · [Código, configuração do banco e execução](https://github.com/ryuclover/Pixelboard#readme)**
 
-<a id="serapeu"></a>
+<a id="cornucopia"></a>
 
-### Serapeu
+### Cornucopia
 
-Plataforma colaborativa para criar, organizar e compartilhar tutoriais passo a passo.
+Sistema quantitativo de análise e agregação de sinais de traders, com foco em consistência, sobrevivência e preservação de capital.
 
-- **Stack:** Next.js, React, TypeScript, Supabase, PostgreSQL/PLpgSQL e Vitest.
-- **Recursos:** tutoriais com blocos de código, autenticação, perguntas e solicitações da comunidade, votação e administração.
-- **Engenharia:** Row Level Security, controle de papéis no banco, funções e triggers, proteção de fluxos de autenticação e testes automatizados.
+- **Stack:** Python, SQLite, empacotamento via `pyproject.toml` e pytest.
+- **Engenharia:** separação entre performance, score e peso; eventos de execução imutáveis, contabilidade FIFO, ingestão CSV/JSON, replay cronológico, avaliação e ranking históricos.
+- **Modelagem:** cálculos ponto-no-tempo, preservação do histórico de coortes e análise de dependência entre traders para estudar vieses e redundância de sinais.
 
-**[Demo](https://serapeu.vercel.app) · [Código, arquitetura e execução](https://github.com/ryuclover/Serapeu#readme)**
-
-<a id="mangator"></a>
-
-### mangator
-
-Aplicação de catálogo e leitura de mangás, webtoons e quadrinhos.
-
-- **Stack:** React, TypeScript, Vite, CSS e funções serverless na Vercel.
-- **Recursos:** catálogo com filtros, detalhes e capítulos, leitor vertical, atalhos de teclado e favoritos no armazenamento local.
-- **Engenharia:** pré-carregamento de imagens e navegação entre capítulos, com interface adaptada a diferentes tamanhos de tela.
-
-**[Demo](https://mangator.vercel.app) · [Código e execução local](https://github.com/ryuclover/mangator#readme)**
-
-<a id="sistemas"></a>
-
-## ⚙️ Desktop, dados e infraestrutura
-
-<a id="masquerada"></a>
-
-### Masquerada
-
-Aplicação desktop de comunicação **P2P e local-first**, com organização em servidores e canais.
-
-- **Stack:** Electron, React, TypeScript, Vite, WebRTC e SQLite.
-- **Recursos:** mensagens, chamadas de voz, compartilhamento de tela e histórico local.
-- **Engenharia:** integração do runtime desktop com a interface React, persistência na máquina do usuário e conexões entre pares via WebRTC.
-
-**[Download para Windows](https://github.com/ryuclover/Masquerada/releases/latest) · [Código, arquitetura e execução](https://github.com/ryuclover/Masquerada#readme)**
+**[Código, etapas e guia técnico](https://github.com/ryuclover/cornucopia#readme)**
 
 <a id="projeto-korp"></a>
 
@@ -204,6 +195,18 @@ Desafio de infraestrutura que parte de uma API HTTP em Go e inclui empacotamento
 - **Como executar:** siga o README da branch padrão para rodar a API com `go run main.go` ou a stack com `docker compose up -d --build`.
 
 **[Código, arquitetura e guia de execução](https://github.com/ryuclover/http-server-projeto-korp#readme)**
+
+<a id="clicktube"></a>
+
+### Clicktube
+
+Plataforma de compartilhamento e reprodução de vídeos inspirada no YouTube.
+
+- **Stack:** React, Vite, Node.js, Express, MongoDB/Mongoose e Cloudinary.
+- **Recursos:** player com atalhos de teclado, Picture-in-Picture, pré-carregamento e barra de buffer; feed com rolagem infinita, busca e navegação para visitantes.
+- **Engenharia:** API separada por controllers, autenticação JWT em cookies HTTP-only, validação de consultas e upload de mídia para Cloudinary.
+
+**[Demo indicada no README](https://clicktubeapp.vercel.app) · [Código e execução local](https://github.com/ryuclover/Clicktube#readme)**
 
 <a id="mercado-pago"></a>
 
@@ -218,33 +221,17 @@ Módulo reutilizável para integrar cobranças PIX a aplicações Flask.
 
 **[Código, endpoints e integração](https://github.com/ryuclover/Modulo-mercado-pago#readme)**
 
-<a id="cornucopia"></a>
+<a id="mangator"></a>
 
-### Cornucopia
+### mangator
 
-Sistema quantitativo de análise e agregação de sinais de traders, com foco em consistência, sobrevivência e preservação de capital.
+Aplicação de catálogo e leitura de mangás, webtoons e quadrinhos.
 
-- **Stack:** Python, SQLite, empacotamento via `pyproject.toml` e pytest.
-- **Engenharia:** separação entre performance, score e peso; eventos de execução imutáveis, contabilidade FIFO, ingestão CSV/JSON, replay cronológico, avaliação e ranking históricos.
-- **Modelagem:** cálculos ponto-no-tempo, preservação do histórico de coortes e análise de dependência entre traders para estudar vieses e redundância de sinais.
+- **Stack:** React, TypeScript, Vite, CSS e funções serverless na Vercel.
+- **Recursos:** catálogo com filtros, detalhes e capítulos, leitor vertical, atalhos de teclado e favoritos no armazenamento local.
+- **Engenharia:** pré-carregamento de imagens e navegação entre capítulos, com interface adaptada a diferentes tamanhos de tela.
 
-**[Código, etapas e guia técnico](https://github.com/ryuclover/cornucopia#readme)**
-
-<a id="interfaces"></a>
-
-## 🎨 Interfaces e portfólio
-
-<a id="portfolio-pessoal"></a>
-
-### Portfólio pessoal — ryuclover.github.io
-
-Site de apresentação profissional com seções sobre trajetória, tecnologias, projetos e contato.
-
-- **Stack:** HTML, CSS e JavaScript.
-- **Interface:** layout em cartões, tema escuro e conteúdo em português e inglês.
-- **Como explorar:** abra `index.html` no navegador ou acesse o site publicado.
-
-**[Site](https://site-six-gules-60.vercel.app) · [Código](https://github.com/ryuclover/ryuclover.github.io)**
+**[Demo](https://mangator.vercel.app) · [Código e execução local](https://github.com/ryuclover/mangator#readme)**
 
 <a id="hote"></a>
 
@@ -258,6 +245,18 @@ Versão estática do front-end de um dos meus primeiros sistemas de eventos, ori
 
 **[Demo](https://hote-main.vercel.app) · [Código e detalhes](https://github.com/ryuclover/Hote-portfolio#readme)**
 
+<a id="portfolio-pessoal"></a>
+
+### Portfólio pessoal — ryuclover.github.io
+
+Site de apresentação profissional com seções sobre trajetória, tecnologias, projetos e contato.
+
+- **Stack:** HTML, CSS e JavaScript.
+- **Interface:** layout em cartões, tema escuro e conteúdo em português e inglês.
+- **Como explorar:** abra `index.html` no navegador ou acesse o site publicado.
+
+**[Site](https://site-six-gules-60.vercel.app) · [Código](https://github.com/ryuclover/ryuclover.github.io)**
+
 **Outros repositórios:** [infinity-dungeon](https://github.com/ryuclover/infinity-dungeon) ainda estava vazio nesta revisão. O repositório [ryuclover](https://github.com/ryuclover/ryuclover) contém o README do perfil, e este guia funciona como índice central.
 
 <a id="tecnologias"></a>
@@ -266,8 +265,8 @@ Versão estática do front-end de um dos meus primeiros sistemas de eventos, ori
 
 | Tecnologia / conceito | Projetos em que aparece |
 | :--- | :--- |
-| TypeScript | Olympus Painel, Wide Studio, Photopea AI Studio, BeeHost, Fast-Travel, Serapeu, mangator, Masquerada |
-| React / Next.js | Olympus Painel, Photopea AI Studio, BeeHost, Fast-Travel, Clicktube, Pixelboard, Serapeu, mangator, Masquerada |
+| TypeScript | Olympus Painel, Wide Studio, Photopea AI Studio, BeeHost, FastBus, Serapeu, mangator, Masquerada |
+| React / Next.js | Olympus Painel, Photopea AI Studio, BeeHost, FastBus, Clicktube, Pixelboard, Serapeu, mangator, Masquerada |
 | Extensões e integração com editores | Wide Studio, Photopea AI Studio |
 | IA generativa / SDXL | Photopea AI Studio |
 | Node.js / Express | BeeHost, Clicktube, Pixelboard |
