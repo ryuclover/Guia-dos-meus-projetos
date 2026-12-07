@@ -16,7 +16,7 @@ Um mapa do meu portfólio, com o objetivo de cada projeto, tecnologias, decisõe
 ## 📑 Navegação
 
 - [Visão geral](#visao-geral)
-- [Projetos em destaque](#destaques): FastBus, Wide Studio, Photopea AI Studio, BeeHost e Masquerada
+- [Top 6](#destaques): FastBus, Wide Studio, Photopea AI Studio, BeeHost, Masquerada e Olympus Painel
 - [Outros projetos](#outros): em ordem de complexidade, do mais completo ao mais simples
 - [Matriz de tecnologias](#tecnologias)
 - [Sobre o autor](#autor)
@@ -25,7 +25,7 @@ Um mapa do meu portfólio, com o objetivo de cada projeto, tecnologias, decisõe
 
 ## 📊 Visão geral
 
-Os cinco primeiros são os que melhor representam o meu trabalho. Os demais ficam abaixo, [em outra seção](#outros).
+Os seis primeiros são os que melhor representam o meu trabalho. Os demais ficam abaixo, [em outra seção](#outros).
 
 | Projeto | Categoria | Tecnologias principais | Acesso |
 | :--- | :--- | :--- | :--- |
@@ -34,12 +34,13 @@ Os cinco primeiros são os que melhor representam o meu trabalho. Os demais fica
 | [Photopea AI Studio](#photopea-ai-studio) | Plugin / edição de imagem com IA | React, TypeScript, Vite, SDXL | [Repositório](https://github.com/ryuclover/photopea-ai-studio) |
 | [BeeHost](#beehost) | Hospedagem de jogos / cloud | React, TypeScript, Node.js, Asaas, Daytona | [Repositório](https://github.com/ryuclover/BeeHost) |
 | [Masquerada](#masquerada) | Comunicação desktop P2P | Electron, React, TypeScript, WebRTC, SQLite | [Download](https://github.com/ryuclover/Masquerada/releases/latest) |
+| [Olympus Painel](#olympus-painel) | Prospecção / CRM / desktop | React, TypeScript, Electron, Python, Flask, SQLite, Supabase | [Repositório](https://github.com/ryuclover/Olympus-painel) |
 
 Os links de demonstração são os publicados pelos projetos; a disponibilidade pode variar. Para instalação e requisitos completos, consulte o README de cada repositório.
 
 <a id="destaques"></a>
 
-## ⭐ Projetos em destaque
+## ⭐ Top 6 — projetos em destaque
 
 <a id="fastbus"></a>
 
@@ -114,25 +115,6 @@ Aplicação desktop de comunicação **P2P e local-first**, com organização em
 
 **[Download para Windows](https://github.com/ryuclover/Masquerada/releases/latest) · [Código, arquitetura e execução](https://github.com/ryuclover/Masquerada#readme)**
 
-<a id="outros"></a>
-
-## 🗂️ Outros projetos
-
-Ordenados por complexidade, do mais completo ao mais simples: vale começar pelos primeiros. Vários são estudos ou projetos antigos e não recebem manutenção.
-
-| Projeto | Categoria | Tecnologias principais | Acesso |
-| :--- | :--- | :--- | :--- |
-| [Olympus Painel](#olympus-painel) | Prospecção / CRM / desktop | React, TypeScript, Electron, Python, Flask, SQLite, Supabase | [Repositório](https://github.com/ryuclover/Olympus-painel) |
-| [Serapeu](#serapeu) | Compartilhamento de conhecimento | Next.js, Supabase, PostgreSQL, Vitest | [Demo](https://serapeu.vercel.app) |
-| [Pixelboard](#pixelboard) | Jogos multiplayer | React, Express, Socket.io, Prisma, PostgreSQL | [Demo](https://pixel-board-platform.vercel.app) |
-| [Cornucopia](#cornucopia) | Análise quantitativa / dados | Python, SQLite, pytest | [Repositório](https://github.com/ryuclover/cornucopia) |
-| [Projeto Korp](#projeto-korp) | DevOps / observabilidade | Go, Docker, NGINX, Prometheus, Grafana, Ansible | [Repositório](https://github.com/ryuclover/http-server-projeto-korp) |
-| [Clicktube](#clicktube) | Compartilhamento de vídeos | React, Express, MongoDB, Cloudinary | [Demo](https://clicktubeapp.vercel.app) |
-| [Módulo Mercado Pago](#mercado-pago) | Integração de pagamentos PIX | Python, Flask, SQLAlchemy | [Repositório](https://github.com/ryuclover/Modulo-mercado-pago) |
-| [mangator](#mangator) | Catálogo / leitura de quadrinhos | React, TypeScript, Vite | [Demo](https://mangator.vercel.app) |
-| [HÔTE](#hote) | Interface de eventos | HTML, CSS, JavaScript | [Demo](https://hote-main.vercel.app) |
-| [Portfólio pessoal](#portfolio-pessoal) | Apresentação profissional | HTML, CSS, JavaScript | [Site](https://site-six-gules-60.vercel.app) |
-
 <a id="olympus-painel"></a>
 
 ### Olympus Painel
@@ -147,6 +129,24 @@ Plataforma de prospecção comercial e gestão de leads, com aplicativo desktop,
 **[Código e configuração](https://github.com/ryuclover/Olympus-painel#readme) · [Guia do backend](https://github.com/ryuclover/Olympus-painel/blob/main/backend/README.md) · [Build para Windows](https://github.com/ryuclover/Olympus-painel/blob/main/README-BUILD.md)**
 
 **Como executar:** instale as dependências com `npm ci` e `python -m pip install -r backend/requirements.txt`, configure as variáveis conforme os arquivos de exemplo e inicie `npm run dev`. Em outro terminal, rode `python app.py` na pasta `backend`. O acesso e as integrações exigem configuração própria; os dados de usuários e credenciais não acompanham o código público.
+
+<a id="outros"></a>
+
+## 🗂️ Outros projetos
+
+Ordenados por complexidade, do mais completo ao mais simples: vale começar pelos primeiros. Vários são estudos ou projetos antigos e não recebem manutenção.
+
+| Projeto | Categoria | Tecnologias principais | Acesso |
+| :--- | :--- | :--- | :--- |
+| [Serapeu](#serapeu) | Compartilhamento de conhecimento | Next.js, Supabase, PostgreSQL, Vitest | [Demo](https://serapeu.vercel.app) |
+| [Pixelboard](#pixelboard) | Jogos multiplayer | React, Express, Socket.io, Prisma, PostgreSQL | [Demo](https://pixel-board-platform.vercel.app) |
+| [Cornucopia](#cornucopia) | Análise quantitativa / dados | Python, SQLite, pytest | [Repositório](https://github.com/ryuclover/cornucopia) |
+| [Projeto Korp](#projeto-korp) | DevOps / observabilidade | Go, Docker, NGINX, Prometheus, Grafana, Ansible | [Repositório](https://github.com/ryuclover/http-server-projeto-korp) |
+| [Clicktube](#clicktube) | Compartilhamento de vídeos | React, Express, MongoDB, Cloudinary | [Demo](https://clicktubeapp.vercel.app) |
+| [Módulo Mercado Pago](#mercado-pago) | Integração de pagamentos PIX | Python, Flask, SQLAlchemy | [Repositório](https://github.com/ryuclover/Modulo-mercado-pago) |
+| [mangator](#mangator) | Catálogo / leitura de quadrinhos | React, TypeScript, Vite | [Demo](https://mangator.vercel.app) |
+| [HÔTE](#hote) | Interface de eventos | HTML, CSS, JavaScript | [Demo](https://hote-main.vercel.app) |
+| [Portfólio pessoal](#portfolio-pessoal) | Apresentação profissional | HTML, CSS, JavaScript | [Site](https://site-six-gules-60.vercel.app) |
 
 <a id="serapeu"></a>
 
